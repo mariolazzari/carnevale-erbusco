@@ -1,0 +1,20 @@
+services:
+  carnevale-erbusco:
+    container_name: carnevale-erbusco
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    restart: unless-stopped
+    init: true
+
+    ports:
+      - "127.0.0.1:3003:3000"
+
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      HOSTNAME: 0.0.0.0
+
+    security_opt:
+      - no-new-privileges:true

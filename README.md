@@ -23,4 +23,5 @@ Le date e il programma 2027 sono volutamente indicati come provvisori/in prepara
 ## Componenti visuali
 
 I componenti `BlurFade`, `ShimmerButton`, `Marquee` e `Particles` sono implementazioni locali leggere ispirate ai pattern di Magic UI e basate su Framer Motion. Possono essere sostituiti con le versioni ufficiali copiandole da https://magicui.design/docs/components.
+
 # carnevale-erbusco
